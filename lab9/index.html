@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="mn" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Герман, Италийн спорт автомашины зургийн цомог.">
+<title>VELOCE · Санал хүсэлт</title>
+<link rel="stylesheet" href="tailwind.css">
+<link rel="stylesheet" href="common.css">
+<script defer src="js/algorithms.js"></script>
+<script defer src="js/experiment.js"></script>
+<script defer src="js/validators.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body class="bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+<header class="max-w-[1160px] mx-auto px-3">
+<nav aria-label="Үндсэн цэс" class="flex items-center justify-between gap-4 flex-wrap py-6">
+<a href="#" class="text-xl font-bold tracking-[.23em]">VELOCE</a>
+<div class="flex gap-4">
+<a class="hover:underline" href="#gallery">Цомог</a>
+<a class="hover:underline" href="#video">Видео</a>
+<a class="hover:underline" href="#contact">Санал хүсэлт</a>
+</div>
+<button type="button" id="theme" class="rounded-full px-4 py-2 bg-brand text-white hover:bg-red-800 cursor-pointer">☀ Гэрэлтэй</button>
+</nav></header>
+<main class="max-w-[1160px] mx-auto px-3">
+<section class="hero rounded-2xl flex flex-col justify-center items-start p-6 md:p-12">
+<h1 class="font-bold mb-6">Хурдны<br><em>гоо зүй.</em></h1>
+<a class="rounded-full px-4 py-2 bg-brand text-white hover:bg-red-800 cursor-pointer" href="#gallery">Загварууд үзэх</a>
+</section>
+<section id="gallery">
+<div class="flex justify-between items-center flex-wrap gap-2 mt-12 mb-6">
+<h2 class="font-bold text-3xl">Спорт автомашинууд</h2>
+<select aria-label="Ангилал" class="border rounded-md p-2 dark:bg-zinc-900">
+<option value="all">Бүгд</option><option value="de">Герман</option><option value="it">Итали</option></select></div>
+<div class="grid grid-cols-1 md:grid-cols-2 min-[992px]:grid-cols-3 gap-6">
+<article data-type="de" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="Porsche 911 — эргүүлэх" aria-describedby="desc1">
+<span class="faces"><img src="img/photo1.jpg" alt="Porsche 911" width="600" height="400"><span id="desc1">Дугуй гэрэл, намхан хамар, хойш нумарсан дээвэр нь 911-ийн таних тэмдэг.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">Porsche 911</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="de" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="BMW M4 — эргүүлэх" aria-describedby="desc2">
+<span class="faces"><img src="img/photo2.jpg" alt="BMW M4" width="600" height="400"><span id="desc2">Өргөн мөр, босоо сараалж бүхий спорт купе.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">BMW M4</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="de" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="Mercedes-AMG GT — эргүүлэх" aria-describedby="desc3">
+<span class="faces"><img src="img/photo3.jpg" alt="Mercedes-AMG GT" width="600" height="400"><span id="desc3">Урт хамар, арагш байрласан бүхээг нь намхан силуэт үүсгэдэг.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">Mercedes-AMG GT</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="it" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="Lamborghini Huracán — эргүүлэх" aria-describedby="desc4">
+<span class="faces"><img src="img/photo4.jpg" alt="Lamborghini Huracán" width="600" height="400"><span id="desc4">Хурц өнцөг, шаантаг хэлбэрийн кузов бүхий Италийн супер машин.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">Lamborghini Huracán</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="de" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="Audi R8 — эргүүлэх" aria-describedby="desc5">
+<span class="faces"><img src="img/photo5.jpg" alt="Audi R8" width="600" height="400"><span id="desc5">Хажуугийн агаар сорох нээлхий нь бүхээгийн арын хөдөлгүүр рүү агаар чиглүүлдэг.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">Audi R8</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="it" class="min-w-0">
+<div class="h-full rounded-2xl overflow-hidden border border-zinc-300 dark:border-zinc-700 dark:bg-zinc-900">
+<button class="shot" type="button" aria-pressed="false" aria-label="Ferrari 488 — эргүүлэх" aria-describedby="desc6">
+<span class="faces"><img src="img/photo6.jpg" alt="Ferrari 488" width="600" height="400"><span id="desc6">Хаалганы арын том агаар сорох нээлхий нь 488-ийн хажуугийн төрхийг тодотгодог.</span></span>
+</button>
+<div class="p-4 flex justify-between"><h3 class="text-xl font-semibold">Ferrari 488</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+</div></section>
+<div class="grid md:grid-cols-2 gap-6 my-12">
+<section id="video" class="min-w-0"><h2 class="text-2xl font-bold mb-4">Зургаан загвар</h2>
+<video class="w-full rounded-2xl" controls preload="none" poster="img/hero.jpg" aria-label="Машины зургийн бичлэг"><source src="video/clip.mp4" type="video/mp4"><source src="video/clip.webm" type="video/webm"><track kind="captions" src="video/clip.mn.vtt" srclang="mn" label="Монгол" default></video></section>
+<section id="contact" class="min-w-0"><h2 class="text-2xl font-bold mb-4">Санал хүсэлт</h2>
+<form id="feedback" novalidate>
+<label for="name">Нэр</label>
+<input id="name" type="text" autocomplete="name" required aria-describedby="name-error">
+<small id="name-error" aria-live="polite"></small>
+<label for="email">Имэйл</label>
+<input id="email" type="email" placeholder="name@example.com" autocomplete="email" required aria-describedby="email-error">
+<small id="email-error" aria-live="polite"></small>
+<label for="password">Туршилтын нууц үг</label>
+<input id="password" type="password" autocomplete="new-password" placeholder="8+ тэмдэгт, үсэг ба тоо" required aria-describedby="password-error">
+<small id="password-error" aria-live="polite"></small>
+<label for="message">Санал хүсэлт <span id="count">0 / 500</span></label>
+<textarea id="message" placeholder="Санал хүсэлтээ бичнэ үү..." rows="4" required aria-describedby="message-error"></textarea>
+<small id="message-error" aria-live="polite"></small>
+<button type="submit">Шалгах</button>
+<output aria-live="polite"></output>
+</form></section></div></main>
+<footer class="max-w-[1160px] mx-auto px-3 py-6 border-t">VELOCE · AI дүрслэл</footer>
+</body></html>
