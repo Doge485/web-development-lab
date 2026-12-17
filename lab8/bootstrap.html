@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="mn" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Сар, гараг, мананцар болон галактикийн зургийн цомог.">
+<title>ORBIT · Bootstrap</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"><link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" href="common.css">
+<script defer src="script.js"></script>
+</head>
+<body class="bg-body text-body">
+<header class="container">
+<nav aria-label="Үндсэн цэс" class="navbar navbar-expand flex-wrap gap-3 py-4">
+<a href="#" class="navbar-brand fw-bold">ORBIT</a>
+<div class="navbar-nav gap-2">
+<a class="nav-link" href="#gallery">Цомог</a>
+<a class="nav-link" href="#video">Видео</a>
+<a class="nav-link" href="#contact">Холбоо</a>
+</div>
+<button type="button" id="theme" class="btn btn-brand rounded-pill px-3">☀ Гэрэлтэй</button>
+</nav></header>
+<main class="container">
+<section class="hero rounded-4 d-flex flex-column justify-content-center align-items-start p-4 p-md-5">
+<h1 class="fw-bold mb-4">Огторгуйн цаадах<br><em>гайхамшиг.</em></h1>
+<a class="btn btn-brand rounded-pill px-3" href="#gallery">Цомгоор аялах</a>
+</section>
+<section id="gallery">
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-5 mb-4">
+<h2 class="fw-bold m-0">Сансрын цомог</h2>
+<select aria-label="Ангилал" class="form-select w-auto">
+<option value="all">Бүгд</option><option value="solar">Нарны аймаг</option><option value="deep">Гүн огторгуй</option><option value="explore">Сансрын аялал</option>
+</select></div>
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+<article data-type="solar" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Сар — эргүүлэх" aria-describedby="desc1">
+<span class="faces"><img src="img/photo1.jpg" alt="Сарны гадаргуугийн тогоонууд бүхий дүрслэл" width="600" height="400"><span id="desc1">Сар бол Дэлхийн байгалийн дагуул. Гадаргуу дээр нь тогоонууд, уулс, өргөн талбай байдаг.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Сар</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="solar" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Ангараг — эргүүлэх" aria-describedby="desc2">
+<span class="faces"><img src="img/photo2.jpg" alt="Улаан улбар шар Ангараг гараг" width="600" height="400"><span id="desc2">Ангараг нь төмрийн исэл агуулсан тоосон гадаргуугаараа улаан туяатай харагддаг.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Ангараг</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="solar" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Санчир — эргүүлэх" aria-describedby="desc3">
+<span class="faces"><img src="img/photo3.jpg" alt="Санчир гараг болон цагираг" width="600" height="400"><span id="desc3">Санчир нь хийн аварга гараг бөгөөд мөс, чулуулгийн хэсгүүдээс тогтсон цагирагтай.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Санчир</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="deep" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Мананцар — эргүүлэх" aria-describedby="desc4">
+<span class="faces"><img src="img/photo4.jpg" alt="Хөх ягаан гэрэлт мананцар" width="600" height="400"><span id="desc4">Мананцар нь сансар дахь хий, тоосны үүл юм. Зарим мананцарт шинэ одод үүсдэг.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Мананцар</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="deep" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Спираль галактик — эргүүлэх" aria-describedby="desc5">
+<span class="faces"><img src="img/photo5.jpg" alt="Алтан төвтэй спираль галактик" width="600" height="400"><span id="desc5">Галактик нь одод, хий, тоос болон бусад бодисын аварга тогтолцоо юм. Спираль галактик мушгирсан бүтэцтэй.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Спираль галактик</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+<article data-type="explore" class="col">
+<div class="card h-100 rounded-4 overflow-hidden">
+<button class="shot" type="button" aria-pressed="false" aria-label="Сансрын нисгэгч — эргүүлэх" aria-describedby="desc6">
+<span class="faces"><img src="img/photo6.jpg" alt="Сарны гадаргуу дээрх нисгэгч, алсад Дэлхий" width="600" height="400"><span id="desc6">Сансрын нисгэгчид тусгай хувцас, төхөөрөмж ашиглан сансрын орчныг судалдаг. Энэ зураг нь төсөөллийн дүрслэл.</span></span>
+</button>
+<div class="card-body d-flex justify-content-between"><h3 class="card-title fs-5 fw-semibold mb-0">Сансрын нисгэгч</h3><span aria-hidden="true">↻</span></div>
+</div></article>
+</div></section>
+<div class="row g-4 my-5">
+<section id="video" class="col-md-6"><h2 class="h3 fw-bold mb-3">Огторгуйн аялал</h2>
+<video class="w-100 rounded-4" controls preload="none" poster="img/hero.jpg" aria-label="Сансрын аяллын бичлэг"><source src="video/clip.mp4" type="video/mp4"><source src="video/clip.webm" type="video/webm"><track kind="captions" src="video/clip.mn.vtt" srclang="mn" label="Монгол" default></video></section>
+<section id="contact" class="col-md-6"><h2 class="h3 fw-bold mb-3">Холбоо барих</h2>
+<form class="needs-validation d-grid gap-3" novalidate>
+<label>Нэр<input class="form-control" name="name" required minlength="2" pattern=".*\S.*" autocomplete="name"></label>
+<label>Имэйл<input type="email" class="form-control" name="email" required autocomplete="email"></label>
+<button class="btn btn-brand rounded-pill px-3" type="submit">Шалгах</button><output aria-live="polite"></output>
+</form></section></div></main>
+<footer class="container py-4 border-top"><a href="tailwind.html">ORBIT · Tailwind</a></footer>
+</body></html>

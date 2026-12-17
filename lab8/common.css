@@ -1,0 +1,18 @@
+body{font-family:Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+.hero{background:linear-gradient(90deg,#060b20ec, #060b2090 45%, transparent),url(img/hero.jpg) center 48%/cover;min-height:clamp(310px,38vw,470px);color:white}
+.hero h1{font-size:clamp(2.4rem,5vw,4.8rem);letter-spacing:-.05em;line-height:1.05}
+.hero em{font-style:normal;color:#f4cf99}
+.shot{aspect-ratio:3/2;perspective:1000px;width:100%;display:block;cursor:pointer;border:0;background:#11172c;color:white;text-align:left;padding:0}
+.faces,.faces img,.faces span{display:block;width:100%;height:100%}
+.faces{position:relative;transform-style:preserve-3d;transition:transform .5s}
+.faces img,.faces span{position:absolute;inset:0;backface-visibility:hidden;object-fit:cover}
+.faces span{background:#28214a;padding:8%;transform:rotateY(180deg);display:grid;align-content:center}
+.shot[aria-pressed=true] .faces{transform:rotateY(180deg)}
+.shot:focus-visible{outline:4px solid #f4cf99;outline-offset:-5px}
+article{transition:transform .3s}
+article:hover,article:focus-within{transform:translateY(-4px)}
+[hidden]{display:none!important}
+form.checked input:invalid{border:2px solid #e34c63}
+form.checked input:valid{border:2px solid #269c75}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

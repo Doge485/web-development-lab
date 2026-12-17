@@ -1,0 +1,6 @@
+:root{--brand:#c4b5fd}
+[data-bs-theme=dark]{--bs-body-bg:#020617;--bs-body-color:#f1f5f9;--bs-border-color:#334155}
+.btn-brand{--bs-btn-bg:var(--brand);--bs-btn-color:#15142a;--bs-btn-hover-bg:#ddd6fe;--bs-btn-hover-color:#15142a;--bs-btn-active-bg:#a78bfa}
+[data-bs-theme=dark] .card{background:#0f172a}
+.container{max-width:1160px}
+.navbar-brand{letter-spacing:.23em}
