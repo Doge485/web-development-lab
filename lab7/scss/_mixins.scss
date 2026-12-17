@@ -1,0 +1,12 @@
+@use "sass:map";
+@use "tokens" as t;
+@mixin respond($name) {
+  @media (max-width: map.get(t.$breakpoints,$name)) {
+    @content;
+  }
+}
+@mixin flex-center($justify: center) {
+  display: flex;
+  align-items: center;
+  justify-content: $justify;
+}

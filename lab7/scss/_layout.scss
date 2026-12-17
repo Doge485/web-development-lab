@@ -1,0 +1,51 @@
+@use "tokens" as *;
+@use "mixins" as *;
+.container {
+  max-width: 1250px;
+  width: 90%;
+  margin: auto;
+}
+#gallery,
+.multimedia {
+  padding: 60px 0 0;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+h2 {
+  font-size: clamp(28px, 4vw, 46px);
+}
+h3 {
+  font-size: rem(23px);
+}
+.section-header p,
+.media__content p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+.search {
+  @include flex-center(flex-start);
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+  padding: 11px 14px;
+  min-width: 230px;
+}
+.search input {
+  border: 0;
+  background: none;
+  color: var(--text);
+  min-width: 0;
+  width: 100%;
+  outline: none;
+}
+.search:focus-within {
+  outline: 2px solid var(--accent);
+}

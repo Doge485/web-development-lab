@@ -1,0 +1,12 @@
+{
+  "name": "orbit-lab7",
+  "private": true,
+  "scripts": {
+    "build": "sass --no-source-map --style=compressed scss/main.scss:style.css scss/guide.scss:guide.css",
+    "watch": "sass --watch --no-source-map scss/main.scss:style.css scss/guide.scss:guide.css",
+    "dev": "sass --no-source-map scss/main.scss style.css"
+  },
+  "devDependencies": {
+    "sass": "^2.1.0"
+  }
+}

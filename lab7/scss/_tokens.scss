@@ -1,0 +1,64 @@
+@use "sass:map";
+@use "sass:math";
+@use "sass:color";
+
+$colors: (
+  dark: (
+    bg: #0b1020,
+    surface: #131d32,
+    text: #f5f3ff,
+    muted: #b6c0d9,
+    accent: #c2b2ff,
+    "gold": #e8c38e,
+    border: #2c3953,
+  ),
+  light: (
+    bg: #f1f3fa,
+    surface: #ffffff,
+    text: #202943,
+    muted: #4f5b75,
+    accent: #573ab6,
+    "gold": #885a20,
+    border: #d2d9e9,
+  ),
+);
+$radii: (
+  card: 18px,
+  pill: 999px,
+  control: 8px,
+  hero: 26px,
+);
+$breakpoints: (
+  tablet: 900px,
+  mobile: 560px,
+);
+
+@function rem($px) {
+  @return math.div($px, 16px) * 1rem;
+}
+@function contrast($bg) {
+  @if color.channel($bg, "lightness", $space: hsl) >60% {
+    @return #20143c;
+  }
+  @return #fff;
+}
+@mixin palette($mode) {
+  $values: map.get($colors, $mode);
+  color-scheme: $mode;
+  @each $key, $value in $values {
+    --#{$key}: #{$value};
+  }
+  --on-accent: #{contrast(map.get($values, accent))};
+}
+:root {
+  @include palette(dark);
+  @each $name, $value in $radii {
+    --radius-#{$name}: #{$value};
+  }
+  --shadow: 0 16px 36px #04081280;
+  --duration: 480ms;
+}
+:root[data-theme="light"] {
+  @include palette(light);
+  --shadow: 0 14px 30px #3848801a;
+}

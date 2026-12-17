@@ -1,0 +1,57 @@
+@use "tokens" as *;
+@use "mixins" as *;
+.multimedia {
+  padding-bottom: 60px;
+}
+.media__grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 20px;
+}
+.media__card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+video,
+iframe {
+  width: 100%;
+  display: block;
+  border: none;
+  background: #101a30;
+}
+video {
+  aspect-ratio: 16/9;
+  object-fit: contain;
+}
+iframe {
+  min-height: 340px;
+}
+.media__content {
+  padding: 22px;
+}
+.media__content h3 {
+  font-size: rem(22px);
+}
+details {
+  margin-top: 15px;
+  color: var(--muted);
+}
+summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+footer {
+  padding: 28px 5vw;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  @include flex-center(space-between);
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: rem(14px);
+}
+footer .brand {
+  color: var(--text);
+}

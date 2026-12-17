@@ -1,0 +1,120 @@
+@use "tokens" as *;
+@use "mixins" as *;
+@include respond(tablet) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .media__grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    min-height: 460px;
+  }
+  .hero__copy {
+    max-width: 75%;
+  }
+  .hero__image {
+    object-position: 70% center;
+  }
+}
+@include respond(mobile) {
+  .header {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 13px 5vw;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 24px;
+  }
+  .brand {
+    font-size: rem(20px);
+  }
+  .hero {
+    margin-top: 12px;
+    min-height: 520px;
+  }
+  .hero__copy {
+    max-width: 100%;
+    align-self: start;
+    padding: 45px 6vw;
+  }
+  .hero:before {
+    background: linear-gradient(180deg, #080d1eea, #080d1e70 55%, transparent);
+  }
+  .hero__image {
+    object-position: 74% center;
+  }
+  .hero__caption {
+    right: 12px;
+    bottom: 12px;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .category__row {
+    align-items: start;
+    flex-direction: column;
+  }
+  .category__button {
+    padding: 9px 14px;
+  }
+  .category__info {
+    width: min(220px, 60vw);
+  }
+  .category__item:nth-child(even) .category__info {
+    left: auto;
+    right: 0;
+  }
+  .section-header {
+    align-items: start;
+  }
+  .search {
+    width: 100%;
+  }
+  #gallery,
+  .multimedia {
+    padding-top: 42px;
+  }
+  .hero__copy p {
+    font-size: rem(16px);
+  }
+  h1 {
+    font-size: rem(46px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .card:hover,
+  .card:focus-within,
+  .theme-toggle:hover,
+  .theme-toggle:focus-visible,
+  .hero__button:hover,
+  .category__button:hover,
+  .card:hover .card__photo > img,
+  .category__info,
+  .card__overlay {
+    transform: none;
+  }
+  .card__inner,
+  .card__inner.card__inner--flipped,
+  .card__back {
+    transform: none;
+  }
+  .card__front,
+  .card__back {
+    backface-visibility: visible;
+  }
+  .card__inner:not(.card__inner--flipped) .card__back,
+  .card__inner.card__inner--flipped .card__front {
+    visibility: hidden;
+  }
+}

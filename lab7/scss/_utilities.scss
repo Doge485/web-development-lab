@@ -1,0 +1,10 @@
+@each $align in (left, center, right) {
+  .u-text-#{$align} {
+    text-align: $align;
+  }
+}
+@each $tone in (accent, muted, "gold") {
+  .u-#{$tone} {
+    color: var(--#{$tone});
+  }
+}

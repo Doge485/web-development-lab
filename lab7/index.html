@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="mn" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>ORBIT — Сансрын аялал</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#gallery">Зургийн цомог руу</a>
+<header class="header">
+    <a class="brand" href="#top">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <circle cx="20" cy="20" r="11" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="20" cy="20" rx="19" ry="6" transform="rotate(-32 20 20)" stroke="currentColor" stroke-width="2"/>
+            <circle cx="34" cy="10" r="3" fill="#eabf8c"/>
+        </svg>
+        <span>ORBIT<small>SPACE GALLERY</small></span>
+    </a>
+    <nav aria-label="Үндсэн цэс">
+        <a href="#top">Нүүр</a>
+        <a href="#gallery">Цомог</a>
+        <a href="#multimedia">Мультимедиа</a>
+    </nav>
+    <button id="theme-toggle" type="button" class="theme-toggle" aria-pressed="true">☀ Гэрэлтэй горим</button>
+</header>
+<main>
+    <section class="hero" aria-labelledby="hero-title">
+        <img class="hero__image" src="img/hero.jpg" alt="Санчир гараг ба түүний цагирагийн сансрын дүрслэл">
+        <div class="hero__copy">
+            <h1 id="hero-title">Огторгуйн цаадах<br><em>гайхамшиг.</em></h1>
+            <p>Сар, гараг, мананцар, галактикийн ертөнцөөр аялж, сансрын зургуудын цаадах түүхийг мэдээрэй.</p>
+            <a class="hero__button" href="#gallery">Цомгоор аялах <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero__caption">САНЧИР ГАРАГ <span>·</span> Концепц дүрслэл</div>
+    </section>
+    <div class="container">
+        <section id="gallery" aria-labelledby="gallery-title">
+            <div class="section-header">
+                <div><h2 id="gallery-title">Сансрын цомог</h2><p>Зураг дээр курсороо байрлуулж, дарахад 3D карт эргэнэ.</p></div>
+                <label class="search"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input type="search" id="gallery-search" placeholder="Зураг хайх..." aria-label="Зураг хайх"></label>
+            </div>
+            <div class="category__row">
+                <div class="category__bar" aria-label="Зургийн ангилал">
+                    <div class="category__item">
+                        <button type="button" class="category__button" data-category="all" aria-pressed="true" aria-describedby="category-all">Бүгд</button>
+                        <div class="category__info" id="category-all" role="tooltip"><img src="img/photo3.jpg" alt=""><div><strong>Бүгд</strong><p>Сар, гараг, оддын ертөнц болон сансрын аяллын бүх дүрслэл.</p></div></div>
+                    </div>
+                    <div class="category__item">
+                        <button type="button" class="category__button" data-category="solar" aria-pressed="false" aria-describedby="category-solar">Нарны аймаг</button>
+                        <div class="category__info" id="category-solar" role="tooltip"><img src="img/photo2.jpg" alt=""><div><strong>Нарны аймаг</strong><p>Сар, Ангараг, Санчир гарагийн дүрслэл.</p></div></div>
+                    </div>
+                    <div class="category__item">
+                        <button type="button" class="category__button" data-category="deep" aria-pressed="false" aria-describedby="category-deep">Гүн огторгуй</button>
+                        <div class="category__info" id="category-deep" role="tooltip"><img src="img/photo5.jpg" alt=""><div><strong>Гүн огторгуй</strong><p>Мананцар болон галактикийн дүрслэл.</p></div></div>
+                    </div>
+                    <div class="category__item">
+                        <button type="button" class="category__button" data-category="explore" aria-pressed="false" aria-describedby="category-explore">Сансрын аялал</button>
+                        <div class="category__info" id="category-explore" role="tooltip"><img src="img/photo6.jpg" alt=""><div><strong>Сансрын аялал</strong><p>Сансрын нисгэгч, Дэлхийн дүр төрх.</p></div></div>
+                    </div>
+                </div>
+                <p id="gallery-count" class="gallery__count u-muted" aria-live="polite">6 зураг</p>
+            </div>
+            <div class="gallery">
+                <article class="card" style="--i:0" data-category="solar" data-search="Сар THE MOON Нарны аймаг Дэлхийн байгалийн дагуул Сар бол Дэлхийн байгалийн дагуул. Гадаргуу дээр нь тогоонууд, уулс, өргөн талбай байдаг.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-1" aria-label="Сар — карт эргүүлэх">
+                        <div class="card__inner" id="flip-1">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo1.jpg" alt="Сарны гадаргуугийн тогоонууд бүхий дүрслэл" width="600" height="400">
+                                    <span class="card__category">Нарны аймаг</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Сар бол Дэлхийн байгалийн дагуул. Гадаргуу дээр нь тогоонууд, уулс, өргөн талбай байдаг.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>THE MOON</small><h3>Сар</h3><p>Дэлхийн байгалийн дагуул</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-1-details">
+                                <span class="card__label">THE MOON</span>
+                                <h3>Сар</h3>
+                                <p>Сар бол Дэлхийн байгалийн дагуул. Гадаргуу дээр нь тогоонууд, уулс, өргөн талбай байдаг.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" style="--i:1" data-category="solar" data-search="Ангараг MARS Нарны аймаг Улаан гараг Ангараг нь төмрийн исэл агуулсан тоосон гадаргуугаараа улаан туяатай харагддаг.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-2" aria-label="Ангараг — карт эргүүлэх">
+                        <div class="card__inner" id="flip-2">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo2.jpg" alt="Улаан улбар шар Ангараг гараг" width="600" height="400">
+                                    <span class="card__category">Нарны аймаг</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Ангараг нь төмрийн исэл агуулсан тоосон гадаргуугаараа улаан туяатай харагддаг.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>MARS</small><h3>Ангараг</h3><p>Улаан гараг</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-2-details">
+                                <span class="card__label">MARS</span>
+                                <h3>Ангараг</h3>
+                                <p>Ангараг нь төмрийн исэл агуулсан тоосон гадаргуугаараа улаан туяатай харагддаг.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" style="--i:2" data-category="solar" data-search="Санчир SATURN Нарны аймаг Мөсөн цагираг Санчир нь хийн аварга гараг бөгөөд мөс, чулуулгийн хэсгүүдээс тогтсон цагирагтай.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-3" aria-label="Санчир — карт эргүүлэх">
+                        <div class="card__inner" id="flip-3">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo3.jpg" alt="Санчир гараг болон цагираг" width="600" height="400">
+                                    <span class="card__category">Нарны аймаг</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Санчир нь хийн аварга гараг бөгөөд мөс, чулуулгийн хэсгүүдээс тогтсон цагирагтай.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>SATURN</small><h3>Санчир</h3><p>Мөсөн цагираг</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-3-details">
+                                <span class="card__label">SATURN</span>
+                                <h3>Санчир</h3>
+                                <p>Санчир нь хийн аварга гараг бөгөөд мөс, чулуулгийн хэсгүүдээс тогтсон цагирагтай.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" style="--i:3" data-category="deep" data-search="Мананцар NEBULA Гүн огторгуй Оддын өлгий Мананцар нь сансар дахь хий, тоосны үүл юм. Зарим мананцарт шинэ одод үүсдэг.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-4" aria-label="Мананцар — карт эргүүлэх">
+                        <div class="card__inner" id="flip-4">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo4.jpg" alt="Хөх ягаан гэрэлт мананцар" width="600" height="400">
+                                    <span class="card__category">Гүн огторгуй</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Мананцар нь сансар дахь хий, тоосны үүл юм. Зарим мананцарт шинэ одод үүсдэг.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>NEBULA</small><h3>Мананцар</h3><p>Оддын өлгий</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-4-details">
+                                <span class="card__label">NEBULA</span>
+                                <h3>Мананцар</h3>
+                                <p>Мананцар нь сансар дахь хий, тоосны үүл юм. Зарим мананцарт шинэ одод үүсдэг.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" style="--i:4" data-category="deep" data-search="Спираль галактик SPIRAL GALAXY Гүн огторгуй Оддын өргөн ертөнц Галактик нь одод, хий, тоос болон бусад бодисын аварга тогтолцоо юм. Спираль галактик мушгирсан бүтэцтэй.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-5" aria-label="Спираль галактик — карт эргүүлэх">
+                        <div class="card__inner" id="flip-5">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo5.jpg" alt="Алтан төвтэй спираль галактик" width="600" height="400">
+                                    <span class="card__category">Гүн огторгуй</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Галактик нь одод, хий, тоос болон бусад бодисын аварга тогтолцоо юм. Спираль галактик мушгирсан бүтэцтэй.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>SPIRAL GALAXY</small><h3>Спираль галактик</h3><p>Оддын өргөн ертөнц</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-5-details">
+                                <span class="card__label">SPIRAL GALAXY</span>
+                                <h3>Спираль галактик</h3>
+                                <p>Галактик нь одод, хий, тоос болон бусад бодисын аварга тогтолцоо юм. Спираль галактик мушгирсан бүтэцтэй.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card" style="--i:5" data-category="explore" data-search="Сансрын нисгэгч SPACE EXPLORATION Сансрын аялал Хязгаараас цааш Сансрын нисгэгчид тусгай хувцас, төхөөрөмж ашиглан сансрын орчныг судалдаг. Энэ зураг нь төсөөллийн дүрслэл.">
+                    <div class="card__stage" role="button" tabindex="0" aria-pressed="false" aria-controls="flip-6" aria-label="Сансрын нисгэгч — карт эргүүлэх">
+                        <div class="card__inner" id="flip-6">
+                            <div class="card__front" aria-hidden="false">
+                                <div class="card__photo">
+                                    <img src="img/photo6.jpg" alt="Сарны гадаргуу дээрх нисгэгч, алсад Дэлхий" width="600" height="400">
+                                    <span class="card__category">Сансрын аялал</span>
+                                    <div class="card__overlay" aria-hidden="true"><p>Сансрын нисгэгчид тусгай хувцас, төхөөрөмж ашиглан сансрын орчныг судалдаг. Энэ зураг нь төсөөллийн дүрслэл.</p></div>
+                                </div>
+                                <div class="card__title"><div><small>SPACE EXPLORATION</small><h3>Сансрын нисгэгч</h3><p>Хязгаараас цааш</p></div><span class="card__icon" aria-hidden="true">↻</span></div>
+                            </div>
+                            <div class="card__back" aria-hidden="true" id="flip-6-details">
+                                <span class="card__label">SPACE EXPLORATION</span>
+                                <h3>Сансрын нисгэгч</h3>
+                                <p>Сансрын нисгэгчид тусгай хувцас, төхөөрөмж ашиглан сансрын орчныг судалдаг. Энэ зураг нь төсөөллийн дүрслэл.</p>
+                                <span class="card__return">↻ Зураг руу буцах</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div id="empty-state" class="empty-state u-text-center" hidden>Тохирох зураг олдсонгүй. Өөр нэрээр хайж үзээрэй.</div>
+        </section>
+        <section id="multimedia" class="multimedia" aria-labelledby="media-title">
+            <div class="section-header"><div><h2 id="media-title">Огторгуйн аялал</h2><p>Видео болон сансрын товч танилцуулга.</p></div></div>
+            <div class="media__grid">
+                <article class="media__card">
+                    <video controls playsinline preload="metadata" poster="img/hero.jpg" aria-label="Сансрын цомгийн богино бичлэг">
+                        <source src="video/clip.mp4" type="video/mp4">
+                        <source src="video/clip.webm" type="video/webm">
+                        <track src="video/clip.mn.vtt" kind="captions" srclang="mn" label="Монгол" default>
+                        <a href="video/clip.mp4">Видео татах</a>
+                    </video>
+                    <div class="media__content"><h3>Сансар огторгуй · Богино бичлэг</h3><p>Дуугүй зурагт бичлэг · Монгол хадмал (CC)</p><details><summary>Бичлэгийн текстэн тайлбар</summary><p>Сар, Ангараг, Санчир, мананцар, спираль галактик болон сансрын нисгэгчийн зургууд дараалан гарна.</p></details></div>
+                </article>
+                <article class="media__card">
+                    <iframe src="guide.html" title="Сансрын үндсэн ойлголтууд" loading="lazy" sandbox="" referrerpolicy="no-referrer"></iframe>
+                    <div class="media__content"><h3>Сансрын товч хөтөч</h3><p>Гараг, од, галактикийн ялгааг мэдээрэй.</p></div>
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+<footer><a class="brand" href="#top">ORBIT.</a><p>Лаборатори 6 · CSS3 · AI концепц дүрслэл</p><a href="#top">Дээш буцах ↑</a></footer>
+</body>
+</html>

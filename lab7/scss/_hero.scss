@@ -1,0 +1,103 @@
+@use "tokens" as *;
+@use "mixins" as *;
+.hero {
+  min-height: 540px;
+  position: relative;
+  isolation: isolate;
+  @include flex-center(flex-start);
+  margin: 22px auto 0;
+  width: min(1440px, 94%);
+  border-radius: var(--radius-hero);
+  overflow: hidden;
+  background: #0b1228;
+  color: #fff;
+}
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #080d1eea, #080d1e99 40%, transparent 78%);
+}
+.hero__copy {
+  padding: 65px 6vw;
+  max-width: 700px;
+  animation: hero-in 0.7s ease-out;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: clamp(43px, 6vw, 88px);
+  font-weight: 700;
+}
+h1 em {
+  color: #e8c38e;
+  font-style: normal;
+}
+.hero__copy p {
+  max-width: 430px;
+  color: #e3e3f2;
+  margin: 26px 0;
+  font-size: rem(18px);
+}
+.hero__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 22px;
+  border-radius: var(--radius-control);
+  background: #e8c38e;
+  color: #221b30;
+  font-weight: bold;
+  transition:
+    transform 0.25s,
+    background 0.25s;
+}
+.hero__button:hover {
+  transform: translateY(-3px);
+  background: #ffdeab;
+}
+.hero__caption {
+  position: absolute;
+  bottom: 20px;
+  right: 24px;
+  border: 1px solid #ffffff45;
+  background: #080d1e9c;
+  padding: 10px 14px;
+  border-radius: 7px;
+  color: white;
+  font-size: rem(12px);
+  letter-spacing: 0.6px;
+}
+.hero__caption span {
+  color: #e8c38e;
+}
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
